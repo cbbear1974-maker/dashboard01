@@ -523,7 +523,7 @@ function renderMe() {
 
 // ---------- 시작 ----------
 function boot() {
-  if (!API || /여기에_배포ID/.test(API)) { $('app').innerHTML = shell('<div class="alert">config.js 에 API_URL 이 설정되지 않았습니다.</div>'); return; }
+  if (!API || /AKfycbx3ED0CE2Mv_9UmHWbSpLEzfrXrzUuMRg-cz7qLLAysv7ejCKUuWeURlAtK_npj-FL36Q/.test(API)) { $('app').innerHTML = shell('<div class="alert">config.js 에 API_URL 이 설정되지 않았습니다.</div>'); return; }
   var q = new URLSearchParams(location.search), act = q.get('a');
   if (act && /^[a-f0-9]{32}$/.test(act)) { renderActivate(act); return; }
   if (!getSess()) { renderLogin(); return; }
